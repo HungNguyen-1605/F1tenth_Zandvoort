@@ -588,30 +588,7 @@ The lap timer records the performance of each completed lap.
 
 The following table provides a format for documenting the experimental results.
 
-| Lap | Lap Time (s) | Peak Speed (m/s) | Lowest Speed (m/s) |
-| --: | -----------: | ---------------: | -----------------: |
-|   1 |            — |                — |                  — |
-|   2 |            — |                — |                  — |
-|   3 |            — |                — |                  — |
-|   4 |            — |                — |                  — |
-|   5 |            — |                — |                  — |
-|   6 |            — |                — |                  — |
-|   7 |            — |                — |                  — |
-|   8 |            — |                — |                  — |
-|   9 |            — |                — |                  — |
-|  10 |            — |                — |                  — |
-
-### Performance Summary
-
-| Metric                | Result |
-| --------------------- | ------ |
-| Total Laps Recorded   | —      |
-| Fastest Lap           | —      |
-| Fastest Lap Time      | —      |
-| Average Lap Time      | —      |
-| Highest Peak Speed    | —      |
-| Lowest Recorded Speed | —      |
-| Number of Collisions  | —      |
+<img width="711" height="613" alt="image" src="https://github.com/user-attachments/assets/b1a48e4f-9b8a-449e-be08-a54781e4d3a9" />
 
 
 
